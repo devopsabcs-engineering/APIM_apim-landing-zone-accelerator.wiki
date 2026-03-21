@@ -1,8 +1,8 @@
 # Deployment Report
 
-_Generated: 2026-03-21 15:34:02 UTC_
+_Generated: 2026-03-21 15:43:27 UTC_
 
-**Workflow Run:** [#11](https://github.com/devopsabcs-engineering/APIM_apim-landing-zone-accelerator/actions/runs/23382666347)
+**Workflow Run:** [#13](https://github.com/devopsabcs-engineering/APIM_apim-landing-zone-accelerator/actions/runs/23382884931)
 **Branch:** `main`
 **Triggered by:** emmanuelknafo
 
@@ -12,14 +12,14 @@ _Generated: 2026-03-21 15:34:02 UTC_
 
 | Application | URL | Version | Smoke Test | Version Endpoint |
 |-------------|-----|---------|------------|------------------|
-| Web App | [https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net](https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 302 | [version](https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net/api/version) |
-| Weather API | [https://app-weather-api-wvwg5gngtozli.azurewebsites.net](https://app-weather-api-wvwg5gngtozli.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 301 | [version](https://app-weather-api-wvwg5gngtozli.azurewebsites.net/api/version) |
-| Star Wars API | [https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net](https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 301 | [version](https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net/api/version) |
-| SOAP API | [https://app-soap-api-eck3siixea55c.azurewebsites.net](https://app-soap-api-eck3siixea55c.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 200 | [version](https://app-soap-api-eck3siixea55c.azurewebsites.net/api/version) |
-| OData API | [https://app-odata-api-y3va2idmk57mg.azurewebsites.net](https://app-odata-api-y3va2idmk57mg.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 200 | [version](https://app-odata-api-y3va2idmk57mg.azurewebsites.net/api/version) |
-| Movie API | [https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net) | `0.1.31.0` | ✅ HTTP 301 | [version](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net/api/version) |
+| Web App | [https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net](https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 302 | [version](https://app-web-app-jqlzyrm7hw4ou.azurewebsites.net/api/version) |
+| Weather API | [https://app-weather-api-wvwg5gngtozli.azurewebsites.net](https://app-weather-api-wvwg5gngtozli.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 301 | [version](https://app-weather-api-wvwg5gngtozli.azurewebsites.net/api/version) |
+| Star Wars API | [https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net](https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 301 | [version](https://app-star-wars-api-o3swnbq56q5wi.azurewebsites.net/api/version) |
+| SOAP API | [https://app-soap-api-eck3siixea55c.azurewebsites.net](https://app-soap-api-eck3siixea55c.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 200 | [version](https://app-soap-api-eck3siixea55c.azurewebsites.net/api/version) |
+| OData API | [https://app-odata-api-y3va2idmk57mg.azurewebsites.net](https://app-odata-api-y3va2idmk57mg.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 200 | [version](https://app-odata-api-y3va2idmk57mg.azurewebsites.net/api/version) |
+| Movie API | [https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net) | `0.1.32.0` | ✅ HTTP 301 | [version](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net/api/version) |
 | Flask App | [https://app-flask-iru5pc6fcyhre.azurewebsites.net](https://app-flask-iru5pc6fcyhre.azurewebsites.net) | `{"python_version":"3.13.11","version":"0.1.31"}` | ✅ HTTP 302 | [version](https://app-flask-iru5pc6fcyhre.azurewebsites.net/version) |
-| Fast API | [https://fast-api-app-insights-001.azurewebsites.net](https://fast-api-app-insights-001.azurewebsites.net) | `{"version":"0.1.31","environment":"production"}` | ✅ HTTP 200 | [version](https://fast-api-app-insights-001.azurewebsites.net/version) |
+| Fast API | [https://fast-api-app-insights-001.azurewebsites.net](https://fast-api-app-insights-001.azurewebsites.net) | `{"version":"0.1.32","environment":"production"}` | ✅ HTTP 200 | [version](https://fast-api-app-insights-001.azurewebsites.net/version) |
 | Appointments API | [https://func-appt-003-ooykm4ncakrlc.azurewebsites.net](https://func-appt-003-ooykm4ncakrlc.azurewebsites.net) | `` | ⚠️ HTTP 404 | [version](https://func-appt-003-ooykm4ncakrlc.azurewebsites.net/api/version) |
 
 ---
@@ -61,7 +61,7 @@ _Generated: 2026-03-21 15:34:02 UTC_
 
 | Property | Value |
 |----------|-------|
-| Run ID | 23382666347 |
-| Run Number | 11 |
-| Commit | `7018f2e` |
-| Timestamp | 2026-03-21 15:34:02 UTC |
+| Run ID | 23382884931 |
+| Run Number | 13 |
+| Commit | `3f687e8` |
+| Timestamp | 2026-03-21 15:43:27 UTC |
