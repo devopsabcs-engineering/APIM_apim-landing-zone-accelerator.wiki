@@ -1,8 +1,8 @@
 # Deployment Report
 
-_Generated: 2026-03-22 16:30:44 UTC_
+_Generated: 2026-03-22 16:45:19 UTC_
 
-**Workflow Run:** [#21](https://github.com/devopsabcs-engineering/APIM_apim-landing-zone-accelerator/actions/runs/23407212736)
+**Workflow Run:** [#3](https://github.com/devopsabcs-engineering/APIM_apim-landing-zone-accelerator/actions/runs/23407473807)
 **Branch:** `main`
 **Triggered by:** emmanuelknafo
 
@@ -18,7 +18,7 @@ _Generated: 2026-03-22 16:30:44 UTC_
 | SOAP API | [https://app-soap-api-eck3siixea55c.azurewebsites.net](https://app-soap-api-eck3siixea55c.azurewebsites.net) | `0.1.74.0` | ✅ HTTP 200 | [version](https://app-soap-api-eck3siixea55c.azurewebsites.net/api/version) |
 | OData API | [https://app-odata-api-y3va2idmk57mg.azurewebsites.net](https://app-odata-api-y3va2idmk57mg.azurewebsites.net) | `0.1.74.0` | ✅ HTTP 200 | [version](https://app-odata-api-y3va2idmk57mg.azurewebsites.net/api/version) |
 | Movie API | [https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net) | `0.1.74.0` | ✅ HTTP 301 | [version](https://app-movie-reviews-api-cknbss3bmafei.azurewebsites.net/api/version) |
-| Flask App | [https://app-flask-iru5pc6fcyhre.azurewebsites.net](https://app-flask-iru5pc6fcyhre.azurewebsites.net) | `{"python_version":"3.13.11","version":"0.1.73"}` | ✅ HTTP 302 | [version](https://app-flask-iru5pc6fcyhre.azurewebsites.net/version) |
+| Flask App | [https://app-flask-iru5pc6fcyhre.azurewebsites.net](https://app-flask-iru5pc6fcyhre.azurewebsites.net) | `{"python_version":"3.13.11","version":"0.1.74"}` | ✅ HTTP 302 | [version](https://app-flask-iru5pc6fcyhre.azurewebsites.net/version) |
 | Fast API | [https://fast-api-app-insights-001.azurewebsites.net](https://fast-api-app-insights-001.azurewebsites.net) | `{"version":"0.1.74","environment":"production"}` | ✅ HTTP 200 | [version](https://fast-api-app-insights-001.azurewebsites.net/version) |
 | Appointments API | [https://func-appt-003-ooykm4ncakrlc.azurewebsites.net](https://func-appt-003-ooykm4ncakrlc.azurewebsites.net) | `0.1.74.0` | ⚠️ HTTP 400 | [version](https://func-appt-003-ooykm4ncakrlc.azurewebsites.net/api/version) |
 
@@ -73,7 +73,7 @@ _Generated: 2026-03-22 16:30:44 UTC_
 
 | Property | Value |
 |----------|-------|
-| Run ID | 23407212736 |
-| Run Number | 21 |
+| Run ID | 23407473807 |
+| Run Number | 3 |
 | Commit | `d0a90a7` |
-| Timestamp | 2026-03-22 16:30:44 UTC |
+| Timestamp | 2026-03-22 16:45:19 UTC |
